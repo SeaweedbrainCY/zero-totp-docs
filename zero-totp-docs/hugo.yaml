@@ -1,5 +1,5 @@
 baseURL: https://docs.zero-totp.com
-languageCode: en-us
+locale: en-us
 title: Zero TOTP Docs
 enableInlineShortcodes: true
 module:
@@ -13,11 +13,16 @@ menu:
     - identifier: versions
       name: Versions
       weight: 1
-    - identifier: v1.12
-      name: Latest (v1.12)
+    - identifier: Latest
+      name: Latest
       pageRef: /latest/
       parent: versions
       weight: 1
+    - identifier: v2.3
+      name:  v2.3
+      pageRef: /v2.3/
+      parent: versions
+      weight: 96
     - identifier: v1.9
       name:  v1.9
       pageRef: /v1.9/

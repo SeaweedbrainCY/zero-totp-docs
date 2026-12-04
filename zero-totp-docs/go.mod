@@ -1,5 +1,5 @@
 module github.com/seaweedbraincy/zero-totp-docs
 
-go 1.19
+go 1.27
 
-require github.com/imfing/hextra v0.11.0 // indirect
+require github.com/imfing/hextra v0.13.0 // indirect
